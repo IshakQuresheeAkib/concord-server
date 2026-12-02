@@ -37,7 +37,7 @@ npm run check        # Full local gate: typecheck, lint, test, build
 ```text
 concord-server/
 ├── src/
-│   ├── app.ts                       # Express app factory (injectable services/repos for tests)
+│   ├── create-app.ts                # Express app factory (injectable services/repos for tests)
 │   ├── index.ts                     # Vercel default export (connects DB lazily, exports app)
 │   ├── server.ts                    # Local HTTP server entry (listens on PORT, graceful shutdown)
 │   ├── config/

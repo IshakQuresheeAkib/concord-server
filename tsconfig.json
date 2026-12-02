@@ -3,6 +3,7 @@
     "target": "ES2023",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
+    "customConditions": ["import"],
     "lib": ["ES2023"],
     "strict": true,
     "noImplicitOverride": true,

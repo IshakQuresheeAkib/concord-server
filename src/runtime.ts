@@ -1,7 +1,7 @@
 import cors from 'cors';
 import express, { type Express, type NextFunction, type Request, type Response } from 'express';
 import helmet from 'helmet';
-import { createApp } from './app.js';
+import { createApp } from './create-app.js';
 import {
   type AppEnv,
   DEFAULT_CLIENT_ORIGINS,

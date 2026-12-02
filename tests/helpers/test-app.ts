@@ -1,6 +1,6 @@
 import type { Express } from 'express';
 import jwt from 'jsonwebtoken';
-import { createApp, type AppDependencies } from '../../src/app.js';
+import { createApp, type AppDependencies } from '../../src/create-app.js';
 import type { AppEnv } from '../../src/config/env.js';
 import { createLogger } from '../../src/shared/logger.js';
 import {
